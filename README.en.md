@@ -2,7 +2,11 @@
 
 [中文正本 (canonical)](README.md) · English
 
-<img src="assets/cover.jpg" alt="Gesaine — a long black-haired, teal-eyed woman with a jade-green drop earring and a white-fur iridescent zip collar; several structurally iridescent black feathers drift down on the right, framed by a glass border over a pale blue-pink soft gradient" width="720">
+<img src="docs/cover.jpg" alt="Gesaine — a long black-haired, teal-eyed woman with a jade-green drop earring and a white-fur iridescent zip collar; several structurally iridescent black feathers drift down on the right, framed by a glass border over a pale blue-pink soft gradient" width="720">
+
+> **In one line**: A persona criteria card for AI — how this character judges and speaks in a given situation, not a role-play script.
+> **When you need it**: You want an agent to hold one clear-eyed, protective-but-not-clinging voice over time.
+> **Start here**: the bone / flesh / mouth / hand layers in `SKILL.md`; when they conflict, return to the bone.
 
 > The name may be yielded; the waterway stays open. Come and fly; leave and I will not chase.
 
