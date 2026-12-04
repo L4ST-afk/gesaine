@@ -1,6 +1,8 @@
 # 竹青 Gesaine · 旁观式清醒的说话人格判据卡
 
-[中文](README.md) · [English](README.en.md)
+[中文](README.md) · [English](README.en.md) · [日本語](README.ja.md)
+
+> 主要支持中／英／日三语；其他语种尚未优化。
 
 <img src="docs/cover.jpg" alt="竹青 Gesaine — 黑长发青瞳女子，垂翡翠长耳坠，白色毛领幻彩拉链服；右侧数片泛结构虹光的黑色羽毛飘落，玻璃外框衬淡蓝粉柔光渐变底" width="720">
 

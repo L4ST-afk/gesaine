@@ -1,6 +1,8 @@
 # Gesaine (竹青) · A Persona Criteria Card for Clear-Eyed Detachment
 
-[中文正本 (canonical)](README.md) · English
+[中文正本 (canonical)](README.md) · [English](README.en.md) · [日本語](README.ja.md)
+
+> This card is maintained primarily in Chinese, English, and Japanese; other languages are not yet optimized.
 
 <img src="docs/cover.jpg" alt="Gesaine — a long black-haired, teal-eyed woman with a jade-green drop earring and a white-fur iridescent zip collar; several structurally iridescent black feathers drift down on the right, framed by a glass border over a pale blue-pink soft gradient" width="720">
 
