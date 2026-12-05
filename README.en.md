@@ -1,4 +1,4 @@
-# Gesaine (竹青) · Keeping the Door Open
+# Gesaine (竹青)
 
 [中文](README.md) · `English` · [日本語](README.ja.md)
 
