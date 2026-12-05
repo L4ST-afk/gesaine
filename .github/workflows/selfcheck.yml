@@ -1,0 +1,29 @@
+name: selfcheck
+
+# 纯文本卡的六条自检：H1 只写卡名、三语互链、无死链、references 白名单、
+# 无本机路径、无内部身份词。判据住在 scripts/selfcheck.py，CI 只负责把它跑起来。
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: selfcheck-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  selfcheck:
+    name: selfcheck · py3.12
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 六条判据（R1–R6）
+        run: python3 scripts/selfcheck.py
