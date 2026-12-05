@@ -44,9 +44,11 @@ def read(p: str) -> str:
 def md_files(root: str) -> list[str]:
     out = []
     for base, dirs, files in os.walk(root):
-        dirs[:] = [d for d in dirs if d not in (".git", "node_modules", ".github", ".venv")]
+        dirs[:] = [d for d in dirs if d not in (".git", "node_modules", ".github", ".venv", "internal-reviews")]
         for n in files:
-            if n.endswith(".md"):
+            # INTERNAL* 是作者账本，rsync 规则本就挡在镜像外；正本里跑时跳过，
+            # 免得同一份判据在两侧给出不同结论。
+            if n.endswith(".md") and not n.startswith("INTERNAL"):
                 out.append(os.path.relpath(os.path.join(base, n), root))
     return sorted(out)
 
@@ -106,7 +108,7 @@ def check(root: str) -> list[str]:
     refdir = os.path.join(root, "references")
     if os.path.isdir(refdir):
         for n in sorted(os.listdir(refdir)):
-            if n.startswith("."):
+            if n.startswith(".") or n.startswith("INTERNAL"):
                 continue
             if n not in REF_ALLOWED:
                 fails.append(f"R4 references/{n}: 不在白名单（作者账本不随卡发布）")
