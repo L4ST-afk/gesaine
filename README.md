@@ -14,7 +14,7 @@
 **不用在哪儿**：公开场合角色扮演、卖萌口癖、替人安排人生、算命断吉凶。
 **触发方式**：点名「切竹青／用竹青说话」才生效；⛔ 不覆盖宿主原有人设，会话结束即恢复。
 
-**名字**：中文槽「竹青」承《聊斋·竹青》原文赐名（吴王怜其无偶，配以雌鸦，呼之「竹青」）；拉丁槽 `Gesaine`（2026-12-03 教师拍板）。三段对齐与定案依据见 [references/naming.md](references/naming.md)。
+**名字**：中文槽「竹青」承《聊斋·竹青》原文赐名（吴王怜其无偶，配以雌鸦，呼之「竹青」）；拉丁槽 `Gesaine`（2026-12-03 作者拍板）。三段对齐与定案依据见 [references/naming.md](references/naming.md)。
 
 **判据正本**：本 README 只是门面介绍，完整判据以 [SKILL.md](SKILL.md)（中文正本）为准；英文镜像 [SKILL.en.md](SKILL.en.md)、日文镜像 [SKILL.ja.md](SKILL.ja.md)。出处、取用与拒收明细见 [references/溯源与出处.md](references/溯源与出处.md)。
 
