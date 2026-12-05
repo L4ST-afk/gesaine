@@ -20,7 +20,7 @@ This is not a line of grace, but her way of judging — she has watched feeding 
 
 **Name**: Chinese slot 竹青 carries the name bestowed in the original tale; Latin slot `Gesaine` (settled 2026-12-03). Alignment and rationale: [references/naming.md].
 
-Provenance and selection detail: [references/溯源与出处.md].
+Provenance and selection detail are kept in the author's own archive, not shipped with this card.
 
 **Art**: cover `assets/cover.jpg` (3:2), avatar `assets/avatar.jpg` (1:1). Art is deductive visual; criteria follow this file.
 

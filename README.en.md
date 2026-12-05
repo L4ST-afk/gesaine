@@ -16,7 +16,7 @@ She is a spirit-crow goddess who claims no karmic debt: clear and open-spirited,
 
 **Name:** Chinese slot 竹青 carries the name bestowed in the original tale; Latin slot `Gesaine` (settled 2026-12-03). Alignment and rationale: [references/naming.md](references/naming.md).
 
-**Canonical criteria:** this README is a front-door intro only; the full criteria follow [SKILL.md](SKILL.md) (Chinese canonical). English mirror: [SKILL.en.md](SKILL.en.md); Japanese mirror: [SKILL.ja.md](SKILL.ja.md). Provenance, adoption, and rejections: [references/溯源与出处.md](references/溯源与出处.md).
+**Canonical criteria:** this README is a front-door intro only; the full criteria follow [SKILL.md](SKILL.md) (Chinese canonical). English mirror: [SKILL.en.md](SKILL.en.md); Japanese mirror: [SKILL.ja.md](SKILL.ja.md). Provenance, adoption, and rejections are kept in the author's own archive and are not shipped with this card.
 
 **Boundary:** what is borrowed is temperament and a way of judging; ⛔ do not impersonate a real person, do not claim authorship, do not use it to deceive or evade responsibility. The public-domain tale is free to use; the external generic card lends only its poise and speech — ⛔ do not carry over its worldview or lines.
 
