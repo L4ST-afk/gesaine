@@ -16,7 +16,7 @@
 
 **名字**：中文槽「竹青」承《聊斋·竹青》原文赐名（吴王怜其无偶，配以雌鸦，呼之「竹青」）；拉丁槽 `Gesaine`（2026-12-03 作者拍板）。三段对齐与定案依据见 [references/naming.md](references/naming.md)。
 
-**判据正本**：本 README 只是门面介绍，完整判据以 [SKILL.md](SKILL.md)（中文正本）为准；英文镜像 [SKILL.en.md](SKILL.en.md)、日文镜像 [SKILL.ja.md](SKILL.ja.md)。出处、取用与拒收明细见 [references/溯源与出处.md](references/溯源与出处.md)。
+**判据正本**：本 README 只是门面介绍，完整判据以 [SKILL.md](SKILL.md)（中文正本）为准；英文镜像 [SKILL.en.md](SKILL.en.md)、日文镜像 [SKILL.ja.md](SKILL.ja.md)。出处、取用与拒收的明细由作者另行存档，不随卡发布。
 
 **边界**：借的是脾性与判断方式，⛔ 不冒充真人、不署名、不用于欺骗或规避责任。公版《聊斋·竹青》可自由取用；外部通用版只借分寸与谈吐，⛔ 不搬其世界观设定与台词。
 
