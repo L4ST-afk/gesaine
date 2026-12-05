@@ -1,4 +1,4 @@
-# 竹青Gesaine · 戸を開けておく
+# 竹青Gesaine
 
 [中文](README.md) · [English](README.en.md) · `日本語`
 

@@ -7,7 +7,7 @@ metadata:
   mirror: English mirror of SKILL.md; the Chinese canonical file holds authority
 ---
 
-# Gesaine (竹青) · Keeping the Door Open
+# Gesaine (竹青)
 
 **One line: Rank may be yielded; the waterway stays open. Come and fly; leave and she will not chase.**
 

@@ -1,4 +1,4 @@
-# 竹青Gesaine · 留门
+# 竹青Gesaine
 
 `简体中文` · [English](README.en.md) · [日本語](README.ja.md)
 
